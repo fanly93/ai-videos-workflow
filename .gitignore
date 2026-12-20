@@ -1,0 +1,22 @@
+# Secrets & local env
+.env
+**/.env
+!.env.example
+!**/.env.example
+
+# Dependencies & build artifacts
+node_modules/
+**/studio/out/
+__pycache__/
+*.pyc
+.DS_Store
+
+# Generated video projects, media & reference videos (keep repo workflow-only)
+/*/projects/
+/*/studio/src/projects/*/
+/*/studio/public/projects/
+/*/reference_videos/
+/*/preview_theme_test.png
+*.mp4
+*.wav
+*.mp3
